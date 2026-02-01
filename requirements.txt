@@ -1,0 +1,26 @@
+# Azure Functions and Services
+azure-functions>=1.17.0
+azure-cosmos>=4.5.0
+
+# LangChain & LangGraph for LLM integration
+langchain-openai>=0.1.0
+langchain-core>=0.2.0
+langgraph>=0.2.0
+
+# Search tool for research agent
+tavily-python>=0.3.0
+
+# Data validation
+pydantic>=2.0.0
+
+# HTTP client
+httpx>=0.25.0
+
+# Environment variables (for local development/testing)
+python-dotenv>=1.0.0
+
+# Research agent pipeline
+# Option 1: Install from local path if you have the tutorial code
+#   pip install -e ../path/to/deep-research-from-scratch
+# Option 2: Copy research_agent_full.py into your services/ directory
+#   and update the import in research_service.py

@@ -1,0 +1,19 @@
+# Local settings (contains secrets)
+local.settings.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+
+# Azure Functions
+bin/
+obj/
+.python_packages/
+
+# Settings
+local.settings.json
+.env
+nul
